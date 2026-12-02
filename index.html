@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="it" data-theme="light" data-materia="biologia">
+<head>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%231f5f4f%27/%3E%3Ccircle cx=%2732%27 cy=%2732%27 r=%2716%27 fill=%27none%27 stroke=%27%23e9f5ef%27 stroke-width=%275%27/%3E%3Ccircle cx=%2737%27 cy=%2729%27 r=%276%27 fill=%27%23e9f5ef%27/%3E%3C/svg%3E">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ripassa · Ripasso — Biologia, Chimica, Fisica</title>
+  <meta name="description" content="Ripasso a domande di biologia, chimica e fisica: sessioni brevi, feedback immediato e progressi salvati in locale.">
+  <meta name="theme-color" content="#f6f1e6">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" id="skip-link" href="#main">Salta al contenuto</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#/" aria-label="Ripasso Biologia — home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="8.5"></circle>
+            <circle cx="12" cy="12" r="3.2"></circle>
+            <path d="M5 7.5c2.6 1 4 2.8 4.8 5M19 16.5c-2.6-1-4-2.8-4.8-5"></path>
+          </svg>
+        </span>
+        <span class="brand-text"><strong>Ripasso</strong><em>biologia</em></span>
+      </a>
+
+      <div class="topbar-right">
+        <nav class="mainnav" aria-label="Navigazione principale">
+          <a href="#/" data-nav="home">Home</a>
+          <a href="#/progressi" data-nav="progress">Progressi</a>
+        </nav>
+        <button type="button" class="remote-open" id="remote-open" data-action="remote-open" aria-haspopup="dialog" aria-label="Telecomando" title="Telecomando">
+          <span class="remote-glyph" aria-hidden="true">🎮</span>
+        </button>
+        <button type="button" class="remote-chip" id="remote-chip" data-action="remote-open" aria-haspopup="dialog" aria-pressed="false" title="Modalità telecomando attiva: apri le impostazioni" hidden>
+          <span aria-hidden="true">🎮</span><span>Telecomando</span>
+        </button>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Passa al tema scuro" title="Tema scuro">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="app-main" tabindex="-1"></main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-brand"><span class="footer-dot"></span> Ripasso Biologia <span class="footer-sep">·</span> si impara richiamando</p>
+      <p class="footer-meta" id="bank-meta"></p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div id="modal-root"></div>
+
+  <script src="data/banks.js"></script>
+  <script src="data/bank.js"></script>
+  <script src="data/fixture.js"></script>
+  <script src="js/util.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/session.js"></script>
+  <script src="js/views.js"></script>
+  <script src="js/remote.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
